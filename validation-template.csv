@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Validation passes,Validation passes,PASS,"npm run lint: PASS: practice-data.csv has 24 valid records"
+T02,Missing or empty input,Validation fails,Validation fails,PASS,"npm test: missing-input EXPECTED FAIL"
+T03,Constraint violation,Validation fails,Validation fails,PASS,"npm test: constraint-violation EXPECTED FAIL for duration_seconds=-1"

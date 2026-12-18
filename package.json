@@ -1,0 +1,8 @@
+{
+  "name": "delivery-pipeline-ci-tests",
+  "private": true,
+  "scripts": {
+    "lint": "node validate.js practice-data.csv",
+    "test": "node test.js"
+  }
+}
